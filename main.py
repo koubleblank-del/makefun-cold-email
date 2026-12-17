@@ -24,6 +24,8 @@ FOLLOW-UP (3 days later) — Subject: Re: [original]
 
 
 def main() -> None:
+    # Keep the formula under the 1000-character cap even if edited later.
+    assert len(FORMULA) <= 1000, len(FORMULA)
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
